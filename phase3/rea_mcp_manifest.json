@@ -1,0 +1,197 @@
+{
+  "initialized": {
+    "name": "rea",
+    "version": "7.2.0"
+  },
+  "calls": [
+    {
+      "label": "project_directory_inventory",
+      "tool": "inspect_artifact",
+      "args": {
+        "path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project",
+        "detail": "complete"
+      },
+      "elapsed_ms": 15441,
+      "result_keys": [
+        "evidence_id",
+        "evidence_format",
+        "subject",
+        "provider",
+        "analysis_profile",
+        "predicate_type",
+        "operation",
+        "parameters",
+        "raw_result",
+        "normalized_result",
+        "confidence",
+        "authority",
+        "environment",
+        "limitations",
+        "relationship_coverage",
+        "locations",
+        "evidence_links"
+      ],
+      "evidence_id": "ev_4eeacbd996ee7f8abee724944c07418945d27cd0d32c22a9dd7e25cb1185445c",
+      "bytes": 572523,
+      "isError": false
+    },
+    {
+      "label": "reference_zip_inventory",
+      "tool": "inspect_artifact",
+      "args": {
+        "path": "/storage/emulated/0/Download/MetroMedia-REA-Video-Analysis.zip",
+        "detail": "complete"
+      },
+      "elapsed_ms": 1885,
+      "result_keys": [
+        "evidence_id",
+        "evidence_format",
+        "subject",
+        "provider",
+        "analysis_profile",
+        "predicate_type",
+        "operation",
+        "parameters",
+        "raw_result",
+        "normalized_result",
+        "confidence",
+        "authority",
+        "environment",
+        "limitations",
+        "relationship_coverage",
+        "locations",
+        "evidence_links"
+      ],
+      "evidence_id": "ev_43656f5c675164a6eaccffdfcad3743874e5ee693f74adeea7ee51e212212d1b",
+      "bytes": 217684,
+      "isError": false
+    },
+    {
+      "label": "captions_strings",
+      "tool": "inspect_file_strings",
+      "args": {
+        "path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project/edits/voice-agents-editorial-v2/captions.srt",
+        "min_length": 3
+      },
+      "elapsed_ms": 65,
+      "result_keys": [
+        "evidence_id",
+        "evidence_format",
+        "subject",
+        "provider",
+        "analysis_profile",
+        "predicate_type",
+        "operation",
+        "parameters",
+        "raw_result",
+        "normalized_result",
+        "confidence",
+        "authority",
+        "environment",
+        "limitations",
+        "relationship_coverage",
+        "locations",
+        "evidence_links",
+        "caller_input_path"
+      ],
+      "evidence_id": "ev_4935582a0f4d2ef0a55a35673fdd79b9f6056cbe3dcb7310b24c463ba677e9c9",
+      "bytes": 9817,
+      "isError": false
+    },
+    {
+      "label": "render_script_strings",
+      "tool": "inspect_file_strings",
+      "args": {
+        "path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project/source/render_editorial_v2.py",
+        "min_length": 6,
+        "offset": 0,
+        "length": 24000
+      },
+      "elapsed_ms": 27,
+      "result_keys": [
+        "error"
+      ],
+      "evidence_id": null,
+      "bytes": 862,
+      "isError": true
+    },
+    {
+      "label": "raw_entropy",
+      "tool": "inspect_byte_entropy",
+      "args": {
+        "path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project/assets/raw.mp4"
+      },
+      "elapsed_ms": 72,
+      "result_keys": [
+        "evidence_id",
+        "evidence_format",
+        "subject",
+        "provider",
+        "analysis_profile",
+        "predicate_type",
+        "operation",
+        "parameters",
+        "raw_result",
+        "normalized_result",
+        "confidence",
+        "authority",
+        "environment",
+        "limitations",
+        "relationship_coverage",
+        "locations",
+        "evidence_links",
+        "caller_input_path"
+      ],
+      "evidence_id": "ev_2fb3f321d05cf16b010d15c992c911da80d5b63c1b707b955b8daf3fd821e6b1",
+      "bytes": 27930,
+      "isError": false
+    },
+    {
+      "label": "polished_entropy",
+      "tool": "inspect_byte_entropy",
+      "args": {
+        "path": "/storage/emulated/0/Download/MetroMedia-Editorial-Podcast-Polished.mp4"
+      },
+      "elapsed_ms": 276,
+      "result_keys": [
+        "summary",
+        "delivery"
+      ],
+      "evidence_id": null,
+      "bytes": 5342,
+      "isError": false
+    },
+    {
+      "label": "playbook_strings",
+      "tool": "inspect_file_strings",
+      "args": {
+        "path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/reference_analysis/EDIT_STYLE_PLAYBOOK.txt",
+        "min_length": 8
+      },
+      "elapsed_ms": 42,
+      "result_keys": [
+        "evidence_id",
+        "evidence_format",
+        "subject",
+        "provider",
+        "analysis_profile",
+        "predicate_type",
+        "operation",
+        "parameters",
+        "raw_result",
+        "normalized_result",
+        "confidence",
+        "authority",
+        "environment",
+        "limitations",
+        "relationship_coverage",
+        "locations",
+        "evidence_links",
+        "caller_input_path"
+      ],
+      "evidence_id": "ev_451b2e5ab83137dacc8a2899813f7ac4bb05c2da740a1cbd54c6e76928e3fc2c",
+      "bytes": 12293,
+      "isError": false
+    }
+  ]
+}

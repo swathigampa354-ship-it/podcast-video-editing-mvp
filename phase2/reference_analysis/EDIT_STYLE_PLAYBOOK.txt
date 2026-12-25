@@ -1,0 +1,37 @@
+METROMEDIA.HOUSE — REFERENCE STYLE PLAYBOOK
+Source: https://filebin.net/v1s5z3rhwophqzvi
+Filename: Video by metromedia.house [Dg3Bctwocj_].mp4
+Format: 1276 x 720 landscape, H.264/AAC, ~23.976fps, 96.27 seconds container duration (96.18 seconds video).
+Method: REA Video v0.1.0 (80deb2b46c09242aa3bf20fcd2ba65beb84c0345), local shot detection and visual inspection of the first frame of all 96 detected shots plus a four-second interval overview and one-second interval opening sheet. No paid VLM, OCR, ASR or source separation. Visual categorization is based on the observed pixels; original filming, exact audio, and editing-app provenance are not proven.
+
+CORE RECIPE
+This is an editorial mini-documentary/promo, not a standard podcast clip. Visuals are chiefly archival-looking interviews, industrial footage and photographs organized around the narrative. It is not simply a filter. The audience sees a fresh image roughly each second; many changes are even shorter. The essential quality is information density and evidence-led visual storytelling. Use original approved podcast dialogue and permitted source footage, not the sample's footage or promotion.
+
+VISUAL MOTIFS (shot numbers based on REA detector)
+1–6: group image enters with a strong bright/pixelated reveal; white background framed photograph and label; irregular polygon masks build a multi-person collage. Replicate with own authorized image tiles, CSS clip-path, subtle scale and staggered reveal.
+7–8: dark silhouette/graphed contrast, then white centered type; concept resets. Don't overuse full-screen empty cards; put words on the exact verbal beat.
+9–13: office and factory footage, darker exposure, small centered white phrase fragments. Use footage that demonstrates the words, never unrelated stock.
+14–20: black grid, blurred/pixelated tiles, hard cuts and black text-only beats; rapid multi-panel founder/company labels. Use deliberate masks and animated counter/labels, not arbitrary template effects.
+21–36: successive interviews, workshop and manufacturing scenes; dark picture-cloud collage (25–26) with images suspended at different scales; cutaways and close details. Create a comparable wall of permitted B-roll frames with a short ease-out camera move/pan.
+37–49: contrast between dramatic archive photo, emotive close-ups, interview and industrial footage; a black reset at 49. Use a brief intentional transition rather than recurring flashes.
+50–64: corkboard-style evidence wall, pinned polaroids, handwritten-style names, red thread and rapid inserts of factories and product details. Replicate with an original board composed of supplied stills, paper borders, accurate factual labels and thin connecting lines; animate a 2D camera between relevant facts.
+65–72: hands, lab detail, device/macro and white/black resets. Use object-level visual evidence for spoken concepts.
+73–76: portrait mosaic builds to a money image and quantity text; use a custom grid and a large, precisely timed numerical payoff, without inventing numbers.
+77–92: interview fragments and engineering scenes; alternate wide context with details; captions anchored centrally for continuity. A simple black cut or subtle crop does more than a generic flashy transition.
+93–96: blue brand headline, sparse dark beat, white graphic/CTA and legal end card. This is the reference's advertisement ending; for our podcast cut, finish on the speaker's payoff, not on the reference brand/CTA.
+
+FOR OUR 15–25s VERTICAL CLIPS
+Recommended structure (20s example; exact changes must follow the source dialogue): 0–2s original cold-open statement, 2–5s subject-relevant B-roll/crop, 5–8s masked collage with short fact labels, 8–11s meaningful cutaway(s) and host reaction, 11–15s visual proof board or motion number graphic, 15–20s strongest conclusion with clear synced text. Aim for 4–5 distinct relevant B-roll inserts; no unrelated movie clips, no reused material from this sample, no artificial flashes that resemble encoding errors. Include the required hosts and campaign credit/disclosure according to actual campaign rules. Keep original voice, music below dialogue, captions readable at phone size. Original footage is landscape; compose intentionally for 9:16 rather than center-cropping the entire reference and losing tiles. 720 x 1280 H.264/AAC.
+
+REUSABLE COMPONENTS
+A. Polygon split-screen reveal: 2–4 image/video masks, clean dark dividers, stagger 80–120ms as a design starting point.
+B. Evidence board: image cards with genuine facts, slight rotation, pin/line linking and a camera move; stop long enough to read key name.
+C. Photo wall: grid/masonry, low-key backdrop; one or two focal images at a time for vertical screens.
+D. Black/white typography reset: one short phrase with controlled scale and fade matching speech, not a long title card.
+E. Data payoff: frame-worthy numerical label tied to a verifiable claim; coordinate the movement and sound accent with the spoken word.
+F. Archive-to-detail cuts: wide to closer object/hand/action, with text maintaining continuity.
+
+Tools: REA Video determines timing & frame evidence; Remotion or HyperFrames can build masks, photo walls, paper cards and animated typography; FFmpeg cuts, crops, composites and mixes. This is a style transfer plan, not a finished remake. No view count or retention data was provided; the reference's engagement performance is unverified.
+
+MEASURED RHYTHM
+96 detected shots, sum 96.183s, mean 1.002s, median 0.667s. 67 under 1s; 89 under 2s. Transitions from REA detector: {'start': 1, 'wipe': 2, 'slide': 1, 'cut': 67, 'flash': 7, 'blur': 6, 'fade': 6, 'whip': 1, 'glitch': 3, 'jump': 1, 'zoom': 1}. Estimated audio tempo 103.4 BPM; 16 possible audio effect events, unverified without listening/stems. REA inferred voice source and AI percentages from signal statistics only; do not treat either as proof. The visual review supports using standard editing and licensed archival-style B-roll, not generating dozens of AI scenes.

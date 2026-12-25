@@ -1,0 +1,365 @@
+{
+  "evidence_id": "ev_4935582a0f4d2ef0a55a35673fdd79b9f6056cbe3dcb7310b24c463ba677e9c9",
+  "evidence_format": 2,
+  "subject": {
+    "identity": {
+      "kind": "file",
+      "sha256": "fc637ebc409b6c699d09487613dd071b08ab5258e3d7abd126f274c86ad72437",
+      "selection": null,
+      "format": "file",
+      "architecture": null
+    },
+    "name": "captions.srt",
+    "local_path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project/edits/voice-agents-editorial-v2/captions.srt"
+  },
+  "provider": {
+    "id": "file-strings",
+    "name": "REA file strings",
+    "version": "1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_file_strings",
+  "parameters": {
+    "path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project/edits/voice-agents-editorial-v2/captions.srt",
+    "min_length": 3,
+    "encodings": [
+      "utf-8",
+      "utf-16le"
+    ],
+    "offset": 0
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "artifact": {
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project/edits/voice-agents-editorial-v2/captions.srt",
+      "bytes": 1098,
+      "sha256": "fc637ebc409b6c699d09487613dd071b08ab5258e3d7abd126f274c86ad72437"
+    },
+    "window": {
+      "offset": 0,
+      "length": 1098
+    },
+    "min_length": 3,
+    "encodings": [
+      "utf-8",
+      "utf-16le"
+    ],
+    "encoding_counts": [
+      {
+        "encoding": "utf-8",
+        "count": 40
+      },
+      {
+        "encoding": "utf-16le",
+        "count": 0
+      }
+    ],
+    "strings": [
+      {
+        "offset": 2,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:00,000 --> 00:00:00,660"
+      },
+      {
+        "offset": 32,
+        "byte_length": 16,
+        "encoding": "utf-8",
+        "length": 16,
+        "value": "I think a lot of"
+      },
+      {
+        "offset": 52,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:00,660 --> 00:00:01,910"
+      },
+      {
+        "offset": 82,
+        "byte_length": 28,
+        "encoding": "utf-8",
+        "length": 28,
+        "value": "companies that are startups,"
+      },
+      {
+        "offset": 114,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:02,260 --> 00:00:03,520"
+      },
+      {
+        "offset": 144,
+        "byte_length": 21,
+        "encoding": "utf-8",
+        "length": 21,
+        "value": "they spend many years"
+      },
+      {
+        "offset": 169,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:03,520 --> 00:00:04,570"
+      },
+      {
+        "offset": 199,
+        "byte_length": 28,
+        "encoding": "utf-8",
+        "length": 28,
+        "value": "before they go international"
+      },
+      {
+        "offset": 231,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:04,940 --> 00:00:05,680"
+      },
+      {
+        "offset": 261,
+        "byte_length": 18,
+        "encoding": "utf-8",
+        "length": 18,
+        "value": "because, you know,"
+      },
+      {
+        "offset": 283,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:05,680 --> 00:00:06,700"
+      },
+      {
+        "offset": 313,
+        "byte_length": 17,
+        "encoding": "utf-8",
+        "length": 17,
+        "value": "it takes a lot of"
+      },
+      {
+        "offset": 334,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:06,700 --> 00:00:07,430"
+      },
+      {
+        "offset": 364,
+        "byte_length": 18,
+        "encoding": "utf-8",
+        "length": 18,
+        "value": "effort to do that."
+      },
+      {
+        "offset": 386,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:07,520 --> 00:00:07,950"
+      },
+      {
+        "offset": 416,
+        "byte_length": 15,
+        "encoding": "utf-8",
+        "length": 15,
+        "value": "I think for us,"
+      },
+      {
+        "offset": 435,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:07,980 --> 00:00:09,280"
+      },
+      {
+        "offset": 465,
+        "byte_length": 19,
+        "encoding": "utf-8",
+        "length": 19,
+        "value": "we kind of early on"
+      },
+      {
+        "offset": 489,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:09,280 --> 00:00:10,160"
+      },
+      {
+        "offset": 519,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "realized that that's going to"
+      },
+      {
+        "offset": 553,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:10,160 --> 00:00:10,680"
+      },
+      {
+        "offset": 583,
+        "byte_length": 19,
+        "encoding": "utf-8",
+        "length": 19,
+        "value": "be super important."
+      },
+      {
+        "offset": 607,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:10,680 --> 00:00:11,620"
+      },
+      {
+        "offset": 637,
+        "byte_length": 20,
+        "encoding": "utf-8",
+        "length": 20,
+        "value": "So we invested a lot"
+      },
+      {
+        "offset": 662,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:11,620 --> 00:00:11,990"
+      },
+      {
+        "offset": 692,
+        "byte_length": 8,
+        "encoding": "utf-8",
+        "length": 8,
+        "value": "in that."
+      },
+      {
+        "offset": 705,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:12,540 --> 00:00:13,500"
+      },
+      {
+        "offset": 735,
+        "byte_length": 20,
+        "encoding": "utf-8",
+        "length": 20,
+        "value": "And so when we bring"
+      },
+      {
+        "offset": 760,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:13,500 --> 00:00:14,250"
+      },
+      {
+        "offset": 790,
+        "byte_length": 23,
+        "encoding": "utf-8",
+        "length": 23,
+        "value": "this product to market,"
+      },
+      {
+        "offset": 818,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:14,380 --> 00:00:15,040"
+      },
+      {
+        "offset": 848,
+        "byte_length": 28,
+        "encoding": "utf-8",
+        "length": 28,
+        "value": "really, what we're trying to"
+      },
+      {
+        "offset": 881,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:15,040 --> 00:00:16,070"
+      },
+      {
+        "offset": 911,
+        "byte_length": 18,
+        "encoding": "utf-8",
+        "length": 18,
+        "value": "do is help people,"
+      },
+      {
+        "offset": 934,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:16,600 --> 00:00:17,900"
+      },
+      {
+        "offset": 964,
+        "byte_length": 23,
+        "encoding": "utf-8",
+        "length": 23,
+        "value": "businesses, developers,"
+      },
+      {
+        "offset": 992,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:17,900 --> 00:00:19,320"
+      },
+      {
+        "offset": 1022,
+        "byte_length": 21,
+        "encoding": "utf-8",
+        "length": 21,
+        "value": "and governments build"
+      },
+      {
+        "offset": 1048,
+        "byte_length": 29,
+        "encoding": "utf-8",
+        "length": 29,
+        "value": "00:00:19,320 --> 00:00:20,420"
+      },
+      {
+        "offset": 1078,
+        "byte_length": 19,
+        "encoding": "utf-8",
+        "length": 19,
+        "value": "great voice agents."
+      }
+    ],
+    "limitations": [
+      "Strings are runs of printable characters, not parsed structure; a run can join unrelated fields or be coincidental bytes.",
+      "UTF-16 strings are reported only when every code unit is a printable Latin-1 character. With both UTF-16 byte orders selected, the same bytes can appear once in each order, shifted by one byte.",
+      "A value holds at most 256 characters; length and byte_length describe the whole string.",
+      "The file-wide hash covers the entire file; strings cover only the selected window."
+    ]
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Strings are runs of printable characters, not parsed structure; a run can join unrelated fields or be coincidental bytes.",
+    "UTF-16 strings are reported only when every code unit is a printable Latin-1 character. With both UTF-16 byte orders selected, the same bytes can appear once in each order, shifted by one byte.",
+    "A value holds at most 256 characters; length and byte_length describe the whole string.",
+    "The file-wide hash covers the entire file; strings cover only the selected window."
+  ],
+  "relationship_coverage": null,
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project/edits/voice-agents-editorial-v2/captions.srt"
+    }
+  ],
+  "evidence_links": [],
+  "caller_input_path": "/data/data/com.termux/files/home/podcast-video-investigation/phase2/project_extracted/video-project/edits/voice-agents-editorial-v2/captions.srt"
+}

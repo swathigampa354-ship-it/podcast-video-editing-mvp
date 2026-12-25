@@ -1,0 +1,28 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Render work / temporary diagnostics
+mvp/job/work/
+mvp/work/
+tools/
+/logs/
+*.out
+*.err
+
+# Extracted reference project and large probe artifacts (not redistributed)
+phase2/project_extracted/
+phase2/contact_refs/
+phase2/frames_probe/
+phase2/reference_analysis/*
+!phase2/reference_analysis/EDIT_STYLE_PLAYBOOK.txt
+!phase2/reference_analysis/SHOT_TIMELINE.csv
+
+# Empty / temporary REA probe output
+phase3/*.stderr.txt
+phase3/*.err
+phase3/nodetest.txt
+phase3/test_write.txt
+
+# Local-only credentials
+.github_token

@@ -1,0 +1,187 @@
+{
+  "frames": [
+    {
+      "frame": 15,
+      "time_s": 0.5,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0015_000.50s.png"
+    },
+    {
+      "frame": 108,
+      "time_s": 3.6,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0108_003.60s.png"
+    },
+    {
+      "frame": 177,
+      "time_s": 5.9,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0177_005.90s.png"
+    },
+    {
+      "frame": 231,
+      "time_s": 7.7,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0231_007.70s.png"
+    },
+    {
+      "frame": 270,
+      "time_s": 9.0,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0270_009.00s.png"
+    },
+    {
+      "frame": 312,
+      "time_s": 10.4,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0312_010.40s.png"
+    },
+    {
+      "frame": 339,
+      "time_s": 11.3,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0339_011.30s.png"
+    },
+    {
+      "frame": 366,
+      "time_s": 12.2,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0366_012.20s.png"
+    },
+    {
+      "frame": 417,
+      "time_s": 13.9,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0417_013.90s.png"
+    },
+    {
+      "frame": 474,
+      "time_s": 15.8,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0474_015.80s.png"
+    },
+    {
+      "frame": 534,
+      "time_s": 17.8,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0534_017.80s.png"
+    },
+    {
+      "frame": 567,
+      "time_s": 18.9,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0567_018.90s.png"
+    },
+    {
+      "frame": 582,
+      "time_s": 19.4,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0582_019.40s.png"
+    },
+    {
+      "frame": 609,
+      "time_s": 20.3,
+      "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/stills/frame_0609_020.30s.png"
+    }
+  ],
+  "count": 14,
+  "caption_coverage": {
+    "frames_checked": 624,
+    "frames_without_caption": 0,
+    "caption_coverage_ratio": 1.0,
+    "cue_count": 20,
+    "max_lines": 2,
+    "min_font_size_used": 46,
+    "configured_font_size": 46,
+    "max_line_width_px": 478.0,
+    "max_width_budget_px": 632,
+    "cues_exceeding_width": [],
+    "cue_duration_min_s": 0.37,
+    "cue_duration_max_s": 1.42,
+    "cue_durations_s": [
+      0.66,
+      1.25,
+      1.26,
+      1.05,
+      0.74,
+      1.02,
+      0.73,
+      0.43,
+      1.3,
+      0.88,
+      0.52,
+      0.94,
+      0.37,
+      0.96,
+      0.75,
+      0.66,
+      1.03,
+      1.3,
+      1.42,
+      1.1
+    ],
+    "line_breaks_explicit": {
+      "1": [
+        "I think a lot of"
+      ],
+      "2": [
+        "companies that",
+        "are startups,"
+      ],
+      "3": [
+        "they spend",
+        "many years"
+      ],
+      "4": [
+        "before they go",
+        "international"
+      ],
+      "5": [
+        "because, you know,"
+      ],
+      "6": [
+        "it takes",
+        "a lot of"
+      ],
+      "7": [
+        "effort to do that."
+      ],
+      "8": [
+        "I think for us,"
+      ],
+      "9": [
+        "we kind of",
+        "early on"
+      ],
+      "10": [
+        "realized that",
+        "that's going to"
+      ],
+      "11": [
+        "be super important."
+      ],
+      "12": [
+        "So we invested a lot"
+      ],
+      "13": [
+        "in that."
+      ],
+      "14": [
+        "And so when we bring"
+      ],
+      "15": [
+        "this product",
+        "to market,"
+      ],
+      "16": [
+        "really, what we're",
+        "trying to"
+      ],
+      "17": [
+        "do is help",
+        "people,"
+      ],
+      "18": [
+        "businesses,",
+        "developers,"
+      ],
+      "19": [
+        "and governments",
+        "build"
+      ],
+      "20": [
+        "great voice agents."
+      ]
+    },
+    "contrast_note": "Near-white text (#FFF AF2) on dark bar rgb(14,15,18) at 93% alpha; active word amber #FFC46B; estimated WCAG contrast > 15:1.",
+    "safe_bottom_margin_px": 44,
+    "caption_text_matches_transcript_words": true
+  }
+}

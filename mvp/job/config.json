@@ -1,0 +1,39 @@
+{
+  "schema": "podcast-editor-config-v1",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "frame_count": 624,
+  "crf": 18,
+  "preset": "medium",
+  "x264_threads": 4,
+  "audio_bitrate": "192k",
+  "bitexact": true,
+  "grain_enabled": true,
+  "grain_note": "Deterministic seeded paper/dark background texture plus 6-frame seeded film-grain cycle (+/-4 levels); no per-run randomness.",
+  "captions": {
+    "size": 46,
+    "min_size": 34,
+    "max_width": 632,
+    "line_spacing": 8,
+    "bottom_margin": 44,
+    "bar_color": [12, 13, 16, 238],
+    "text_color": [255, 250, 242],
+    "active_color": [255, 196, 107]
+  },
+  "audio": {
+    "bed_target_rms_db": -34.0,
+    "duck_depth": 0.78,
+    "max_peak_dbfs": -1.8
+  },
+  "preview": {
+    "duration_s": 4.0,
+    "width": 360,
+    "height": 640,
+    "fps": 15
+  },
+  "paper_seed": 7,
+  "dark_seed": 19,
+  "bed_seed": 2026,
+  "sfx_seed": 4242
+}

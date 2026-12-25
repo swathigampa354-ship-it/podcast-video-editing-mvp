@@ -1,0 +1,34 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "podcast_editor",
+    "render",
+    "--mode",
+    "preview",
+    "--report",
+    "job/logs/render_preview.json"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 36.15,
+  "cpu_seconds": 29.14,
+  "cpu_utilization_percent": 80.6,
+  "peak_process_tree_rss_kb": 262720,
+  "peak_process_tree_rss_mib": 256.6,
+  "min_system_mem_available_kb": 2348588,
+  "min_system_mem_available_mib": 2293.5,
+  "poll_samples": 219,
+  "rss_trace_kb_every_20_samples": [
+    136088,
+    144000,
+    177984,
+    189276,
+    196684,
+    219956,
+    213540,
+    220292,
+    221600,
+    215636
+  ],
+  "clock_ticks_per_second": 100
+}

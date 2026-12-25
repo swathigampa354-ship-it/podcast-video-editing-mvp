@@ -1,0 +1,101 @@
+{
+  "schema": "podcast-editor-qc-v1",
+  "video": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/out/voice-agents-editorial-mvp.mp4",
+  "probe": {
+    "path": "/data/data/com.termux/files/home/podcast-video-investigation/mvp/job/out/voice-agents-editorial-mvp.mp4",
+    "bytes": 12822743,
+    "duration_s": 20.8,
+    "bit_rate_bps": 4931824,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 720,
+      "height": 1280,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "624",
+      "bit_rate": "4731327",
+      "color_space": "bt709",
+      "color_primaries": null,
+      "color_transfer": null,
+      "color_range": "tv"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bit_rate": "191558",
+      "duration": "20.800000"
+    }
+  },
+  "full_decode": {
+    "exit": 0,
+    "clean": true,
+    "stderr": ""
+  },
+  "luma_and_motion": {
+    "frames_decoded": 624,
+    "mean_luma_min": 0.18562,
+    "mean_luma_max": 0.79368,
+    "mean_luma_avg": 0.57058,
+    "frames_below_pix_th_0_10": 0,
+    "frame_diff_min": 0.1455,
+    "frame_diff_p05": 0.1961,
+    "frame_diff_median": 0.3627,
+    "near_static_frame_pairs_below_0_5": 392
+  },
+  "blackdetect": {
+    "intervals": [],
+    "count": 0
+  },
+  "freezedetect": {
+    "noise_threshold_db": -60.0,
+    "min_duration_s": 0.5,
+    "intervals": [],
+    "count": 0
+  },
+  "loudness": {
+    "integrated_lufs": -15.8,
+    "lra_lu": 1.8,
+    "true_peak_dbfs": -1.8
+  },
+  "speech_alignment": {
+    "best_lag_samples_at_8k": 0,
+    "best_lag_ms": 0.0,
+    "normalized_correlation": 0.99903,
+    "zero_lag_correlation": 0.99903,
+    "samples_compared_at_8k": 165884,
+    "method": "FFT cross-correlation of 8 kHz mono output vs loudnorm-only original speech (wav)."
+  },
+  "caption_coverage": null,
+  "plan_counts": {
+    "scenes": 8,
+    "broll_inserts": 5,
+    "transitions": 8,
+    "diagonal_wipes": 3,
+    "hard_cuts": 4,
+    "curtain_reveals": 1
+  },
+  "checks": {
+    "resolution_720x1280": true,
+    "fps_30": true,
+    "frame_count_624": true,
+    "duration_20_8s": true,
+    "h264_yuv420p": true,
+    "aac_48k_stereo": true,
+    "full_decode_clean": true,
+    "no_black_frames": true,
+    "no_long_freezes": true,
+    "loudness_in_target_band": true,
+    "true_peak_safe": true,
+    "speech_alignment_within_50ms": true,
+    "five_broll_inserts": true,
+    "white_banner_hook_present": true,
+    "transitions_present": true
+  },
+  "all_checks_pass": true
+}

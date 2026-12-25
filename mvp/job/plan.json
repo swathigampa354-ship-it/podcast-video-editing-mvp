@@ -1,0 +1,61 @@
+{
+  "schema": "podcast-editor-plan-v1",
+  "duration_s": 20.8,
+  "source": {
+    "video": "source/raw.mp4",
+    "sha256": "818291ad7087a70457b2439442d4eec2f0142625558300c197fc6ce8acfd2b21",
+    "transcript": "source/transcript.json",
+    "transcript_sha256": "fe4a8c80336cdafacbb9454389a79443167f7e3dc09105cdae55ab26d300b2bb",
+    "captions_srt": "source/captions.srt",
+    "captions_srt_sha256": "fc637ebc409b6c699d09487613dd071b08ab5258e3d7abd126f274c86ad72437"
+  },
+  "style": {
+    "white_banner_hook": true,
+    "references": [
+      "/storage/emulated/0/Download/MetroMedia-Editorial-Podcast-Polished.mp4 (style/layout reference only)",
+      "/storage/emulated/0/Download/01-White-Banner.mp4 (white top-banner hook reference only)",
+      "phase2/reference_analysis/EDIT_STYLE_PLAYBOOK.txt (editorial playbook)"
+    ],
+    "palette": {
+      "paper": "#F5EFE4",
+      "ink": "#111214",
+      "orange": "#FF5A1F",
+      "amber": "#FFC46B"
+    },
+    "policy": "No footage, captions, branding or audio from the reference renders is reused; all inserts are original code-rendered graphics plus live A-roll PIP."
+  },
+  "scenes": [
+    {"id": "hook_white_banner", "kind": "aroll", "start_frame": 0, "end_frame": 68, "start": 0.0, "end": 2.2667, "headline": "STARTUPS SPEND YEARS BEFORE GOING GLOBAL", "note": "White banner hook over native wide two-shot; chapter 01 THE WAIT."},
+    {"id": "broll_years", "kind": "broll", "start_frame": 68, "end_frame": 147, "start": 2.2667, "end": 4.9, "headline": "MANY YEARS BEFORE GOING GLOBAL", "note": "Timeline bars YR1..YR5+ and paper-plane-to-globe arrival."},
+    {"id": "broll_effort", "kind": "broll", "start_frame": 147, "end_frame": 223, "start": 4.9, "end": 7.4333, "headline": "IT TAKES A LOT OF EFFORT", "note": "Effort meter and rising staircase; cut matches real source cut at 4.9049 s."},
+    {"id": "aroll_for_us", "kind": "aroll", "start_frame": 223, "end_frame": 240, "start": 7.4333, "end": 8.0, "headline": "“I think for us,”", "note": "Interview breath before the early-bet board."},
+    {"id": "broll_early_bet", "kind": "broll", "start_frame": 240, "end_frame": 358, "start": 8.0, "end": 11.9333, "headline": "EARLY ON · SUPER IMPORTANT · INVESTED A LOT", "note": "Evidence board with three speech-timed cards and animated connectors."},
+    {"id": "aroll_invested", "kind": "aroll", "start_frame": 358, "end_frame": 376, "start": 11.9333, "end": 12.5333, "headline": "“So we invested a lot in that.”", "note": "Interview beat over the speech gap 11.92-12.54 s."},
+    {"id": "broll_product_market", "kind": "broll", "start_frame": 376, "end_frame": 451, "start": 12.5333, "end": 15.0333, "headline": "BRING THIS PRODUCT TO MARKET", "note": "Product box to market target system map plus quoted transcript line."},
+    {"id": "broll_audience_payoff", "kind": "broll", "start_frame": 451, "end_frame": 624, "start": 15.0333, "end": 20.8, "headline": "HELP PEOPLE, BUSINESSES, DEVELOPERS & GOVERNMENTS BUILD GREAT VOICE AGENTS", "note": "Four speech-triggered audience cards, then curtain reveal to animated voice waveform payoff at 19.32 s."}
+  ],
+  "broll_inserts": [
+    {"id": "insert_01_years_wait", "scene_id": "broll_years", "start_frame": 68, "end_frame": 147, "label": "MANY YEARS BEFORE GOING GLOBAL", "topic": "Startups spend many years before going international (2.26-4.50 s).", "provenance": "Code-rendered timeline, YR1..YR5+ illustrative bars and globe/plane vector graphic with live circular A-roll PIP; no stock footage."},
+    {"id": "insert_02_effort", "scene_id": "broll_effort", "start_frame": 147, "end_frame": 223, "label": "A LOT OF EFFORT", "topic": "It takes a lot of effort to do that (4.94-7.36 s).", "provenance": "Code-rendered illustrative effort meter and rising staircase with live A-roll PIP; not a measured value."},
+    {"id": "insert_03_early_bet", "scene_id": "broll_early_bet", "start_frame": 240, "end_frame": 358, "label": "EARLY ON · SUPER IMPORTANT · INVESTED A LOT", "topic": "Realized early on it would be super important and invested a lot in that (7.98-11.92 s).", "provenance": "Code-rendered evidence-board synthesis of the spoken point with live A-roll PIP; no third-party imagery."},
+    {"id": "insert_04_product_market", "scene_id": "broll_product_market", "start_frame": 376, "end_frame": 451, "label": "THIS PRODUCT → TO MARKET", "topic": "Bringing the product to market and what they are trying to do (12.54-15.04 s).", "provenance": "Code-rendered isometric product box and market target system map plus quoted transcript line with live A-roll PIP."},
+    {"id": "insert_05_audience_payoff", "scene_id": "broll_audience_payoff", "start_frame": 451, "end_frame": 624, "label": "PEOPLE · BUSINESSES · DEVELOPERS · GOVERNMENTS · GREAT VOICE AGENTS", "topic": "Help people, businesses, developers and governments build great voice agents (15.04-20.42 s).", "provenance": "Code-rendered audience cards with original vector icons and animated voice waveform payoff with live A-roll PIP; no stock footage or reference audio."}
+  ],
+  "transitions": [
+    {"frame": 68, "type": "diagonal_wipe", "from": "hook_white_banner", "to": "broll_years", "duration_frames": 5, "note": "Orange/cream diagonal sweep; content always underneath."},
+    {"frame": 147, "type": "hard_cut_match_source_cut", "from": "broll_years", "to": "broll_effort", "duration_frames": 1, "note": "Aligned to the real source camera cut at 4.9049 s."},
+    {"frame": 223, "type": "diagonal_wipe", "from": "broll_effort", "to": "aroll_for_us", "duration_frames": 5, "note": "Back to interview breath."},
+    {"frame": 240, "type": "hard_cut", "from": "aroll_for_us", "to": "broll_early_bet", "duration_frames": 1, "note": "Onset of 'we kind of early on' (7.98 s)."},
+    {"frame": 358, "type": "hard_cut", "from": "broll_early_bet", "to": "aroll_invested", "duration_frames": 1, "note": "Speech gap / reaction beat 11.933-12.533 s."},
+    {"frame": 376, "type": "diagonal_wipe", "from": "aroll_invested", "to": "broll_product_market", "duration_frames": 5, "note": "Onset of 'And so when we bring' (12.54 s)."},
+    {"frame": 451, "type": "hard_cut", "from": "broll_product_market", "to": "broll_audience_payoff", "duration_frames": 1, "note": "Onset of 'do is help people' (15.04 s)."},
+    {"frame": 580, "type": "curtain_reveal", "from": "broll_audience_payoff", "to": "broll_audience_payoff", "duration_frames": 9, "note": "Internal dark curtain sweep at 'great' (19.32 s) to waveform payoff."}
+  ],
+  "audio_cues": {
+    "speech_source": "source/raw.mp4 (original dialogue preserved in order and timing; highpass 65 Hz + loudnorm I=-16 TP=-1.8 LRA=9)",
+    "music_bed": "Original deterministic synthesized ambient pad/pulse/pluck bed, sidechain ducked 0.78 depth under speech",
+    "whooshes": [68, 223, 240, 376, 451, 580],
+    "ticks": [97, 253, 331, 601],
+    "payoff": [580]
+  }
+}

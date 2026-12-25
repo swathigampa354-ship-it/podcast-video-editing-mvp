@@ -1,0 +1,137 @@
+{
+  "summary": {
+    "evidence_id": "ev_e83c6510aeea1630559db48c608fe4fcfe84ebf1ba7f0bbecae1405b79ab386d",
+    "evidence_format": 2,
+    "subject": {
+      "identity": {
+        "kind": "file",
+        "sha256": "126d90093b4e56fa64b2896ad2e53e50eeb03124767f754121b49a7349809f25",
+        "selection": null,
+        "format": "file",
+        "architecture": null
+      },
+      "name": "MetroMedia-Editorial-Podcast-Polished.mp4",
+      "local_path": "/storage/emulated/0/Download/MetroMedia-Editorial-Podcast-Polished.mp4"
+    },
+    "provider": {
+      "id": "rea-analysis-view",
+      "name": "REA analysis view projection",
+      "version": "1"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis-view",
+    "operation": "inspect_analysis_view",
+    "parameters": {
+      "parent_evidence_id": "ev_92f9638c85c3d92d6e0d39acc21dc76cc257451c76b3123e1b2acd6b49ca49c7",
+      "view": {
+        "kind": "summary"
+      }
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "kind": "summary",
+      "view": {
+        "kind": "summary"
+      },
+      "parent_evidence_id": "ev_92f9638c85c3d92d6e0d39acc21dc76cc257451c76b3123e1b2acd6b49ca49c7",
+      "parent_digest": "92f9638c85c3d92d6e0d39acc21dc76cc257451c76b3123e1b2acd6b49ca49c7",
+      "view_digest": "8448de05c86865327682d2ec905150315030804aa48012b378cc080b1fa79250",
+      "artifact": {
+        "path": "/storage/emulated/0/Download/MetroMedia-Editorial-Podcast-Polished.mp4",
+        "sha256": "126d90093b4e56fa64b2896ad2e53e50eeb03124767f754121b49a7349809f25"
+      },
+      "coverage": {
+        "status": "complete-within-view",
+        "examined": 1404,
+        "total": 1404,
+        "next_offset": null,
+        "exhausted": true
+      },
+      "limitations": [
+        "Entropy does not prove encryption; compressed and encrypted bytes cannot be distinguished by this measure.",
+        "Entropy is rounded to four decimal places; thresholds classify those reported values. Small blocks can underestimate entropy.",
+        "The file-wide hash and entropy cover the entire file; blocks and runs cover only the selected window. Empty input has entropy 0 by convention."
+      ],
+      "unknowns": [],
+      "summary": {
+        "artifact": {
+          "path": "/storage/emulated/0/Download/MetroMedia-Editorial-Podcast-Polished.mp4",
+          "bytes": 5748271,
+          "sha256": "126d90093b4e56fa64b2896ad2e53e50eeb03124767f754121b49a7349809f25"
+        },
+        "block_size": 4096,
+        "window": {
+          "offset": 0,
+          "length": 5748271
+        },
+        "file_entropy": 7.9964,
+        "thresholds": {
+          "high": 7.2,
+          "low": 1
+        },
+        "block_count": 1404,
+        "run_count": 1,
+        "runs": [
+          {
+            "offset": 20480,
+            "length": 5727791,
+            "classification": "high"
+          }
+        ],
+        "top_runs": [
+          {
+            "offset": 20480,
+            "length": 5727791,
+            "classification": "high"
+          }
+        ]
+      },
+      "parent_operation": "inspect_byte_entropy"
+    },
+    "confidence": "derived",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Entropy does not prove encryption; compressed and encrypted bytes cannot be distinguished by this measure.",
+      "Entropy is rounded to four decimal places; thresholds classify those reported values. Small blocks can underestimate entropy.",
+      "The file-wide hash and entropy cover the entire file; blocks and runs cover only the selected window. Empty input has entropy 0 by convention."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "artifact-path",
+        "path": "/storage/emulated/0/Download/MetroMedia-Editorial-Podcast-Polished.mp4"
+      }
+    ],
+    "evidence_links": [
+      "ev_92f9638c85c3d92d6e0d39acc21dc76cc257451c76b3123e1b2acd6b49ca49c7"
+    ]
+  },
+  "delivery": {
+    "kind": "agent-budget-summary",
+    "setting": "delivery.agent_result_budget_bytes",
+    "budget_bytes": 32768,
+    "budget_source": "default",
+    "budget_minimum": 4096,
+    "budget_maximum": 10485760,
+    "complete_bytes": 72005,
+    "estimated_complete_tokens": 24002,
+    "evidence_id": "ev_92f9638c85c3d92d6e0d39acc21dc76cc257451c76b3123e1b2acd6b49ca49c7",
+    "retained": "session",
+    "next": {
+      "operation": "inspect_analysis_view",
+      "arguments": {
+        "source": {
+          "kind": "retained-evidence",
+          "evidence_id": "ev_92f9638c85c3d92d6e0d39acc21dc76cc257451c76b3123e1b2acd6b49ca49c7"
+        },
+        "view": {
+          "kind": "evidence-json",
+          "offset": 0
+        },
+        "retain_page": false
+      }
+    },
+    "note": "Complete inspect_byte_entropy Evidence ev_92f9638c85c3d92d6e0d39acc21dc76cc257451c76b3123e1b2acd6b49ca49c7 is 72005 bytes (about 24002 tokens, estimated at 3 bytes per token), over the agent result budget of 32768 bytes (delivery.agent_result_budget_bytes, source default), so its summary was delivered. Nothing was truncated. It is retained in this session: next pages its exact JSON through inspect_analysis_view (follow coverage.next_offset); the producer's own views select facts more cheaply. Pass detail complete for all of it inline, or raise delivery.agent_result_budget_bytes with update_analysis_settings."
+  }
+}
